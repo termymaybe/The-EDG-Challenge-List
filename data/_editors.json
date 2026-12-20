@@ -6,8 +6,13 @@
     },
     {
         "role": "admin",
-        "name": "List Admins - termymaybe", "SpikedCherry", "crashmdox"
-        "link": "https://www.youtube.com/@TermyMaybe", "https://www.youtube.com/channel/UCpfzJwXI845Q6LcJcSlQMUg", "https://www.youtube.com/channel/UC2vDZWWpt2Opg8ylwUxmRBw"
+        "name": "List Admins - termymaybe",
+        "link": "https://www.youtube.com/@TermyMaybe"
+    },
+    {
+        "role": "admin",
+        "name": "List Admins - SpikedCherry",
+        "link": "https://www.youtube.com/channel/UCpfzJwXI845Q6LcJcSlQMUg"
     },
     {
         "role": "helper",
