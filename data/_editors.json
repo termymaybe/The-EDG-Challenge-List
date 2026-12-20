@@ -1,13 +1,13 @@
 [
     {
         "role": "owner",
-        "name": "List Owner",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
+        "name": "List Owner - chicken_somethin",
+        "link": "https://www.youtube.com/channel/UCW2tcJjynH5xXYQ_4-veF2g"
     },
     {
         "role": "admin",
-        "name": "List Admin",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
+        "name": "List Admins - termymaybe, SpikedCherry",
+        "link": "https://www.youtube.com/@TermyMaybe, https://www.youtube.com/channel/UCpfzJwXI845Q6LcJcSlQMUg"
     },
     {
         "role": "helper",
