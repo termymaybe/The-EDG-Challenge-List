@@ -96,22 +96,53 @@ export default {
             this.message = "Unable to load levels.";
         }
     },
-
     methods: {
-        submitRecord() {
-            const record = {
-                player: this.player,
-                level: this.selectedLevel,
-                percent: this.percent,
-                video: this.video,
-                raw: this.raw,
-                notes: this.notes
-            };
+    async submitRecord() {
 
-            console.log("Record submission:", record);
+        const record = {
+            player: this.player,
+            level: String(this.selectedLevel),
+            percent: Number(this.percent),
+            video: this.video,
+            raw: this.raw,
+            notes: this.notes
+        };
 
-            this.message =
-                "Form validated. Submission backend not connected yet.";
+        this.message = "Submitting record...";
+
+        try {
+            const response = await fetch(
+                "http://localhost:3000/submit-record",
+                {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify(record)
+                }
+            );
+
+            const result = await response.json();
+
+            if (!response.ok) {
+                throw new Error(
+                    result.error || "Submission failed."
+                );
+            }
+
+            this.message = "Record submitted successfully!";
+
+            this.player = "";
+            this.selectedLevel = "";
+            this.percent = 100;
+            this.video = "";
+            this.raw = "";
+            this.notes = "";
+
+        } catch (error) {
+            this.message = error.message;
         }
     }
+}
+  
 };
