@@ -112,7 +112,7 @@ export default {
 
         try {
             const response = await fetch(
-                "http://localhost:3000/submit-record",
+    "https://congenial-bassoon-jrp5xp54r795fj59g-3000.app.github.dev/submit-record",
                 {
                     method: "POST",
                     headers: {
