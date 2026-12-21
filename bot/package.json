@@ -1,0 +1,16 @@
+{
+    "name": "edgll-submissions",
+    "version": "1.0.0",
+    "private": true,
+    "main": "bot.js",
+    "scripts": {
+        "start": "node bot.js"
+    },
+    "dependencies": {
+        "discord.js": "^14.28.0",
+        "express": "^5.0.0",
+        "cors": "^2.8.5",
+        "dotenv": "^16.0.0",
+        "express-rate-limit": "^8.0.0"
+    }
+}
