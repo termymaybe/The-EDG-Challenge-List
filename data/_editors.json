@@ -2,7 +2,7 @@
     {
         "role": "owner",
         "name": "List Owner - chicken_somethin",
-        "link": "https://www.youtube.com/channel/UCW2tcJjynH5xXYQ_4-veF2g"
+        <a>href = "https://www.youtube.com/channel/UCW2tcJjynH5xXYQ_4-veF2g"</a>
     },
     {
         "role": "admin",
