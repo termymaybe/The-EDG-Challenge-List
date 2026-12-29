@@ -3,11 +3,6 @@ import { fetchList } from "../content.js";
 export default {
     template: `
         <main class="page-submit">
-            <div class="rules-container">
-            <h1>Rules</h1>
-                <p>IF YOU HAVE ANY QUESTIONS DM @(ADMIN) termymaybe ON DISCORD <br>
-                Achieved the record without using hacks <br>
-</p>
                 </div>
             <div class="submit-container">
                 <h1>Submit a Record</h1>
