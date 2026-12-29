@@ -5,6 +5,7 @@ export default {
         <main class="page-submit">
                 </div>
             <div class="submit-container">
+                <button = "button">Rules</button>
                 <h1>Submit a Record</h1>
                 <p>Submit your Geometry Dash record for review.</p>
 
@@ -145,8 +146,5 @@ export default {
         }
     }
 }
-
-
-<button = "button">Rules</button>
     
 };
