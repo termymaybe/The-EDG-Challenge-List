@@ -4,12 +4,12 @@
     padding: 2rem;
 }
 
-.page-submit {
+.submit-rules {
     padding-left: 50px;
 }
 
-.page-submit p{
-    padding-top: 100px;
+.submit-rules p {
+    padding-top: 10px;
 }
 
 .submit-container {
