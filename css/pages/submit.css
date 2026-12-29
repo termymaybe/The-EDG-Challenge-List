@@ -66,10 +66,6 @@
     color: var(--color-on-background);
 }
 
-.rules-container h1 {
-    margin-top: 1rem;
-}
-
 .rules-container form {
     display: flex;
     flex-direction: column;
@@ -79,31 +75,4 @@
 
 .rules-container label {
     font-weight: bold;
-}
-
-.rules-container input,
-.rules-container select,
-.rules-container textarea {
-    padding: 0.8rem;
-    border: 1px solid #888;
-    border-radius: 6px;
-    background: var(--color-background-hover);
-    color: var(--color-on-background);
-    font: inherit;
-}
-
-.rules-container textarea {
-    min-height: 100px;
-    resize: vertical;
-}
-
-.rules-container button {
-    margin-top: 1rem;
-    padding: 0.9rem;
-    border: none;
-    border-radius: 6px;
-    background: var(--color-primary);
-    color: var(--color-on-primary);
-    font: inherit;
-    cursor: pointer;
 }
