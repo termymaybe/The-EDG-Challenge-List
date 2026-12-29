@@ -4,6 +4,8 @@ export default {
     template: `
         <main class="page-submit">
             <div class="submit-container">
+                <h1>Rules</h1>
+                <p>hi</p>
                 <h1>Submit a Record</h1>
                 <p>Submit your Geometry Dash record for review.</p>
 
