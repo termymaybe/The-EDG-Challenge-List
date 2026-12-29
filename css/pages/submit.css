@@ -4,18 +4,6 @@
     padding: 2rem;
 }
 
-.rules-container {
-    max-width: 350px;
-    margin-right: 350;
-    padding: 2rem;
-    background: var(--color-background);
-    color: var(--color-on-background);
-}
-
-.rules-container h1 {
-    margin-bottom: 1rem;
-}
-
 .submit-container {
     max-width: 650px;
     margin: 0 auto;
