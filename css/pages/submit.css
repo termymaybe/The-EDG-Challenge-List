@@ -60,7 +60,7 @@
 
 .rules-container {
     margin: 0 auto;
-    padding: 50px;
+    padding: 150px;
     background: var(--color-background);
     color: var(--color-on-background);
 }
