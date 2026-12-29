@@ -57,11 +57,3 @@
 .submit-container button:hover {
     opacity: 0.85;
 }
-
-.rules-container {
-    max-width: 325px;
-    margin: 0 auto;
-    padding: 150px;
-    background: var(--color-background);
-    color: var(--color-on-background);
-}
