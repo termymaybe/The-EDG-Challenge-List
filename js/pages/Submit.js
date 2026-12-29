@@ -8,7 +8,7 @@ export default {
                 <p>IF YOU HAVE ANY QUESTIONS DM @(ADMIN) termymaybe ON DISCORD <br>
                 Achieved the record without using hacks <br>
 </p>
-                
+                </div>
             <div class="submit-container">
                 <h1>Submit a Record</h1>
                 <p>Submit your Geometry Dash record for review.</p>
