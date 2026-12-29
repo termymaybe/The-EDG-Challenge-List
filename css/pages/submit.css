@@ -4,11 +4,11 @@
     padding: 2rem;
 }
 
-.submit-rules {
+.rules-container {
     padding: 0, 10, 0, 0;
 }
 
-.submit-rules p {
+.rules-container p {
     padding-top: 30px;
 }
 
