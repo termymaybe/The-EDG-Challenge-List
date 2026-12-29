@@ -4,6 +4,10 @@
     padding: 2rem;
 }
 
+.page-submit {
+    padding-right: 50px;
+}
+
 .submit-container {
     max-width: 650px;
     margin: 0 auto;
