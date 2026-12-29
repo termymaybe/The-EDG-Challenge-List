@@ -2,7 +2,7 @@ import { fetchList } from "../content.js";
 
 export default {
     template: `
-        <main class="submit-rules">
+        <main class="page-submit">
             <div class="rules-container">
             <h1>Rules</h1>
                 <p>hi</p>
