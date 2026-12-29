@@ -12,10 +12,6 @@
     color: var(--color-on-background);
 }
 
-.rules-container h1 {
-    margin-bottom: 1rem;
-}
-
 
 .submit-container {
     max-width: 650px;
