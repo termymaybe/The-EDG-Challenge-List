@@ -57,7 +57,3 @@
 .submit-container button:hover {
     opacity: 0.85;
 }
-
-.rules-container {
-    max-width: 650px;
-}
