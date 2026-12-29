@@ -61,7 +61,7 @@
 .rules-container {
     max-width: 250px;
     margin: 2 auto;
-    padding: 150px, 150px, 0, 0;
+    padding: 250px, 0, 0, 150px;
     background: var(--color-background);
     color: var(--color-on-background);
 }
