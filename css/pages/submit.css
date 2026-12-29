@@ -59,9 +59,9 @@
 }
 
 .rules-container {
-    max-width: 100px;
+    max-width: 250px;
     margin: 0 auto;
-    padding: 150px;
+    padding-right: 150px;
     background: var(--color-background);
     color: var(--color-on-background);
 }
