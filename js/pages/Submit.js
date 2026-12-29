@@ -145,5 +145,8 @@ export default {
         }
     }
 }
-  
+
+
+<button = "button">Rules</button>
+    
 };
