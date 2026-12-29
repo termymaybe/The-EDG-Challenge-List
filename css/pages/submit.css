@@ -60,7 +60,7 @@
 
 .rules-container {
     max-width: 250px;
-    margin: 1 auto;
+    margin: 2 auto;
     padding-right: 150px;
     background: var(--color-background);
     color: var(--color-on-background);
