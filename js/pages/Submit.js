@@ -115,7 +115,7 @@ export default {
 
         try {
             const response = await fetch(
-    "https://congenial-bassoon-jrp5xp54r795fj59g-3000.app.github.dev/submit-record",
+    "https://ubiquitous-xylophone-qv5qqpp5qw6qhx6g7-3000.app.github.dev/",
                 {
                     method: "POST",
                     headers: {
