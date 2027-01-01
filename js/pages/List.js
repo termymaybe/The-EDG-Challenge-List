@@ -98,7 +98,7 @@ export default {
                             </li>
                         </ol>
                     </template>
-                    <h3>Submission Requirements</h3>
+                    <h2>Submission Requirements</h2>
                     <p>Achieved the record without using hacks</p>
 <p>Achieved the record on the level that is listed on the site - please check the level ID before you submit a record</p>
 <p>Have either audio of your clicks or recording of your clicks from another device with both the screen and the input device viewable. Edited audio only does not count</p>
@@ -109,7 +109,7 @@ export default {
 <p>Once a level falls onto the Legacy List, we stop accepting records for it, the only ones we do is the ones posted while the level was still on the main/extended list.</p>
 <p>Your video must have enough fps and quality to be accepted (Preferrabbly no less than 30fps and 480p)</p>
 <p>You must have a cheat indicator at all times, including the end-screen</p>
-<h3>Verification Submission</h3>
+<h2>Verification Submission</h2>
 <p>You must follow all the rules in RECORD SUBMISSIONS</p>
 <p>NO PLATFORMERS ALLOWED</p>
 <p>The level you uploaded has to be the version you verified, and you need to provide the right id</p>
