@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificaion Submission</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Submit a Verification</h1>
+
+    <p>
+        Verification Submissions.
+    </p>
+
+    <form id="recordForm">
+
+        <label for="player">Player Name</label>
+        <input
+            type="text"
+            id="player"
+            name="player"
+            placeholder="Your GD username"
+            required
+        >
+      
+      <label for="creators">Creators</label>
+        <input
+            type="text"
+            id="creators"
+            name="creators"
+            placeholder="Creators of the level"
+            required
+        >
+
+        <label for="levelid">ID</label>
+        <input
+            type="text"
+            id="levelid"
+            name="levelid"
+            placeholder="Your Level's in-game ID"
+            required
+        >
+        <label for="video">Video Evidence</label>
+        <input
+            type="url"
+            id="video"
+            name="video"
+            placeholder="YouTube video URL"
+            required
+        >
+
+        <label for="raw">Raw Footage (Optional)</label>
+        <input
+            type="url"
+            id="raw"
+            name="raw"
+            placeholder="Raw footage URL"
+        >
+
+        <label for="notes">Additional Notes</label>
+        <textarea
+            id="notes"
+            name="notes"
+            placeholder="Any additional information..."
+        ></textarea>
+
+        <button type="submit">
+            Submit Verification
+        </button>
+
+    </form>
+
+    <p id="message" role="status"></p>
+    </div>
+    
+<script src="script.js"></script>
+
+</body>
+</html>
+</html>
