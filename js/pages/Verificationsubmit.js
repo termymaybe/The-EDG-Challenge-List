@@ -8,7 +8,7 @@ export default {
                 <h1>Submit a Verification</h1>
                 <p>Submit your Geometry Dash level for review.</p>
 
-                <form @submit.prevent="submitRecord">
+                <form @submit.prevent="submitverification">
 
                     <label for="player">Player Name</label>
                     <input
