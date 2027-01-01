@@ -99,30 +99,31 @@ export default {
                         </ol>
                     </template>
                     <h3>Submission Requirements</h3>
-                    <p>
-                        Achieved the record without using hacks (however, FPS bypass is allowed)
-                    </p>
-                    <p>
-                        Achieved the record on the level that is listed on the site - please check the level ID before you submit a record
-                    </p>
-                    <p>
-                        Have either audio of your clicks or recording of your clicks from another device with both the screen and the input device viewable. Edited audio only does not count
-                    </p>
-                    <p>
-                        The recording must have a previous attempt and entire death animation shown before the completion, unless the completion is on the first attempt. Everyplay records are exempt from this
-                    </p>
-                    <p>
-                        The recording must also show the player hit the endwall and the "level completed!" popup, or the completion will be invalidated.
-                    </p>
-                    <p>
-                        Do not use secret routes or bug routes. Your record WILL be denied.
-                    </p>
-                    <p>
-                        Do not use easy modes, only a record of the unmodified level qualifies. That means NO copying levels for yourself (even if you need to add startposes, it will not count if you beat it from 0 on your own version if the version isn't approved by the list moderators).
-                    </p>
-                    <p>
-                        Once a level falls onto the Legacy List, we stop accepting records for it, the only ones we do is the ones posted while the level was still on the main/extended list.
-                    </p>
+                    <p>Achieved the record without using hacks</p>
+<p>Achieved the record on the level that is listed on the site - please check the level ID before you submit a record</p>
+<p>Have either audio of your clicks or recording of your clicks from another device with both the screen and the input device viewable. Edited audio only does not count</p>
+<p>The recording must have a previous attempt and entire death animation shown before the completion, unless the completion is on the first attempt. Everyplay records are exempt from this</p>
+<p>The recording must also show the player hit the endwall and the "level completed!" popup, or the completion will be invalidated.</p>
+<p>Do not use secret routes or bug routes. Your record WILL be denied.</p>
+<p>Do not use easy modes, only a record of the unmodified level qualifies. That means NO copying levels for yourself (even if you need to add startposes, it will not count if you beat it from 0 on your own version if the version isn't approved by the list moderators).</p>
+<p>Once a level falls onto the Legacy List, we stop accepting records for it, the only ones we do is the ones posted while the level was still on the main/extended list.</p>
+<p>Your video must have enough fps and quality to be accepted (Preferrabbly no less than 30fps and 480p)</p>
+<p>You must have a cheat indicator at all times, including the end-screen</p>
+<h3>Verification Submission</h3>
+<p>You must follow all the rules in RECORD SUBMISSIONS</p>
+<p>NO PLATFORMERS ALLOWED</p>
+<p>The level you uploaded has to be the version you verified, and you need to provide the right id</p>
+<p>Don't update your level after you submit it, if you do then your level will be taken off the list and the moderators will review the change, if it doesn't change the gameplay and doesn't change a lot of the decoration, then it may be brought back</p>
+<p>If there's any signs of an Auto-Deco mod, or layout generator, the level will be denied</p>
+<p>No putting secret ways or skips to make the level easier</p>
+<p>The level must be newly made (after the list's release)</p>
+<p>The level CAN take inspiration from other levels, however don't blatanly copy deco or gameplay from somewhere else, even if you change it a bit</p>
+<p>Make sure to submit levels easier/on the same difficulty as insane demon (1. the difficulty of getting 100%, not the difficulty of the gameplay, 2. the difficulty ceiling will raise over time)</p>
+<p>Your level must be shorter than 2min and longer than 10s (not counting start or end screens)</p>
+<p>Your levels have to be appropriate (No NSFW, gore, etc.)</p>
+<p>Don't make LDMs that change the gameplay or visually nerf/buff the level a lot. Yes it can visually nerf, as it probably will, but not to an extent like making a whole layout as your LDM</p>
+<p>The level will be checked by mods and judged on enjoyment and all the rules above. Have fun!</p>
+
                 </div>
             </div>
         </main>
