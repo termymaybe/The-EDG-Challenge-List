@@ -3,7 +3,6 @@ import { fetchList } from "../content.js";
 export default {
     template: `
         <main class="page-submit">
-                </div>
             <div class="submit-container">
                 <h1>Submit a Verification</h1>
                 <p>Submit your Geometry Dash level for review.</p>
@@ -97,7 +96,7 @@ export default {
         const record = {
             player: this.player,
             creators: this.creators,
-            levelid: Number(this.percent),
+            levelid: Number(this.levelid),
             video: this.video,
             raw: this.raw,
             notes: this.notes
@@ -129,7 +128,7 @@ export default {
 
             this.player = "";
             this.creators = "";
-            this.levelid = 100;
+            this.levelid = "";
             this.video = "";
             this.raw = "";
             this.notes = "";
