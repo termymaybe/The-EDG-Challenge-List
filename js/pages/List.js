@@ -116,7 +116,7 @@ export default {
 <p>Don't update your level after you submit it, if you do then your level will be taken off the list and the moderators will review the change, if it doesn't change the gameplay and doesn't change a lot of the decoration, then it may be brought back</p>
 <p>If there's any signs of an Auto-Deco mod, or layout generator, the level will be denied</p>
 <p>No putting secret ways or skips to make the level easier</p>
-<p>The level must be newly made (after the list's release)</p>
+<p>The level must be newly made (after the list's release) FOR THE LIST! submitting levels that are/were on other lists wont get accepted</p>
 <p>The level CAN take inspiration from other levels, however don't blatanly copy deco or gameplay from somewhere else, even if you change it a bit</p>
 <p>Make sure to submit levels easier/on the same difficulty as insane demon (1. the difficulty of getting 100%, not the difficulty of the gameplay, 2. the difficulty ceiling will raise over time)</p>
 <p>Your level must be shorter than 2min and longer than 10s (not counting start or end screens)</p>
