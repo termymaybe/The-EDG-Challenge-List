@@ -8,6 +8,6 @@ export default [
     { path: '/', component: List },
     { path: '/leaderboard', component: Leaderboard },
     { path: '/roulette', component: Roulette },
-    {path: '/submit', component: Submit},
-    {path: '/verificationsubmit', component: verificationsubmit}
+    {path: '/submit', component: Submit },
+    { path: '/submitverification', component: verificationsubmit }
 ];
