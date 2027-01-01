@@ -144,47 +144,6 @@ app.post("/submit-record", submissionLimiter, async (req, res) => {
     }
 });
 
-client.login(process.env.DISCORD_TOKEN);
-
-app.listen(process.env.PORT || 3000, () => {
-    console.log("Submission server running.");
-});
-
-require("dotenv").config();
-
-const express = require("express");
-const cors = require("cors");
-const { rateLimit } = require("express-rate-limit");
-
-const {
-    Client,
-    GatewayIntentBits,
-    EmbedBuilder
-} = require("discord.js");
-
-const app = express();
-
-const client = new Client({
-    intents: [GatewayIntentBits.Guilds]
-});
-
-app.use(cors({
-    origin: process.env.WEBSITE_ORIGIN
-}));
-
-app.use(express.json({ limit: "10kb" }));
-
-const submissionLimiter = rateLimit({
-    windowMs: 60 * 1000,
-    limit: 3,
-    standardHeaders: "draft-8",
-    legacyHeaders: false
-});
-
-client.once("clientReady", () => {
-    console.log(`Bot online as ${client.user.tag}`);
-});
-
 app.post("/submit-verification", submissionLimiter, async (req, res) => {
 
     try {
@@ -214,7 +173,7 @@ app.post("/submit-verification", submissionLimiter, async (req, res) => {
         if (
             !validText(player, 50) ||
             !validText(creators, 50) ||
-            !validNumber(levelid, 100) ||
+            !validText(levelid, 100) ||
             !validText(video, 500) ||
             !validUrl(video) ||
             (raw && (!validText(raw, 500) || !validUrl(raw))) ||
@@ -233,7 +192,7 @@ app.post("/submit-verification", submissionLimiter, async (req, res) => {
                 .replace(/@/g, "@\u200b");
 
         const channel = await client.channels.fetch(
-            process.env.SUBMISSION_CHANNEL_ID
+            process.env.VERIFICATION_CHANNEL_ID
         );
 
         if (!channel || !channel.isSendable()) {
