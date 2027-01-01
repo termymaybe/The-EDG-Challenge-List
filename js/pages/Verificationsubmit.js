@@ -28,7 +28,7 @@ export default {
                     <label for="levelid">Level ID</label>
                     <input
                         id="levelid"
-                        v-model.number="levelid"
+                        v-model.trim="levelid"
                         type="text"
                         required
                     >
@@ -106,7 +106,7 @@ export default {
 
         try {
             const response = await fetch(
-    "https://congenial-bassoon-jrp5xp54r795fj59g-3000.app.github.dev/submit-record",
+    "https://congenial-bassoon-jrp5xp54r795fj59g-3000.app.github.dev/submit-verification",
                 {
                     method: "POST",
                     headers: {
@@ -124,7 +124,7 @@ export default {
                 );
             }
 
-            this.message = "Record submitted successfully!";
+            this.message = "Verification submitted successfully!";
 
             this.player = "";
             this.creators = "";
