@@ -199,7 +199,7 @@ app.post("/submit-verification", submissionLimiter, async (req, res) => {
             process.env.VERIFICATION_CHANNEL_ID
         );
 
-        if (!channel || !channel.isSendable()) {
+        if (!channel || !channel.threads) {
             throw new Error("Submission channel unavailable");
         }
 
