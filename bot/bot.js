@@ -238,10 +238,14 @@ app.post("/submit-verification", submissionLimiter, async (req, res) => {
             )
             .setTimestamp();
 
-        await channel.send({
-            embeds: [embed],
-            allowedMentions: { parse: [] }
-        });
+        await channel.threads.create({
+    name: `${clean(player)} - ${clean(levelid)}`,
+    message: {
+        embeds: [embed],
+        allowedMentions: { parse: [] }
+    }
+});
+
 
         res.status(201).json({
             success: true,
