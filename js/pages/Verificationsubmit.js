@@ -2,8 +2,8 @@ import { fetchList } from "../content.js";
 
 export default {
     template: `
-        <main class="page-submit">
-            <div class="submit-container">
+        <main class="page-verificationsubmit">
+            <div class="verificationsubmit-container">
                 <h1>Submit a Verification</h1>
                 <p>Submit your Geometry Dash level for review.</p>
 
