@@ -113,7 +113,7 @@ export default {
 
         try {
             const response = await fetch(
-    "https://edgll-api.fallstreaklist.workers.dev/submit-verification",
+    "https://edgll-api.fallstreaklist.workers.dev/submit-record",
                 {
                     method: "POST",
                     headers: {
