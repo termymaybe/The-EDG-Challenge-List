@@ -57,7 +57,7 @@ export default {
                         v-model.trim="notes"
                     ></textarea>
 
-                    <button type="submitverification">Submit Verification</button>
+                    <button type="submit">Submit Verification</button>
 
                     <p role="status">{{ message }}</p>
                 </form>
