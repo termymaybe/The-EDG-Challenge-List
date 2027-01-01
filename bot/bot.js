@@ -85,6 +85,7 @@ app.post("/submit-record", submissionLimiter, async (req, res) => {
         const channel = await client.channels.fetch(
             process.env.SUBMISSION_CHANNEL_ID
         );
+console.log("Fetched channel:", channel?.id, "Type:", channel?.type, "Threads:", !!channel?.threads);
 
         if (!channel || !channel.threads) {
             throw new Error("Submission channel unavailable");
