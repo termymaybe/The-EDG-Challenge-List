@@ -29,7 +29,7 @@ export default {
                     <input
                         id="levelid"
                         v-model.number="levelid"
-                        type="number"
+                        type="text"
                         required
                     >
 
@@ -96,7 +96,7 @@ export default {
         const record = {
             player: this.player,
             creators: this.creators,
-            levelid: Number(this.levelid),
+            levelid: this.levelid,
             video: this.video,
             raw: this.raw,
             notes: this.notes
