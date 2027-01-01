@@ -29,7 +29,7 @@ export default {
                     <label for="levelid">Level ID</label>
                     <input
                         id="percent"
-                        v-model.number="percent"
+                        v-model.number="levelid"
                         type="number"
                         min="1"
                         max="100"
