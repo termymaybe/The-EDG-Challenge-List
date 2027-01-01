@@ -86,7 +86,7 @@ app.post("/submit-record", submissionLimiter, async (req, res) => {
             process.env.SUBMISSION_CHANNEL_ID
         );
 
-        if (!channel || !channel.isSendable()) {
+        if (!channel || !channel.threads) {
             throw new Error("Submission channel unavailable");
         }
 
@@ -125,10 +125,14 @@ app.post("/submit-record", submissionLimiter, async (req, res) => {
             )
             .setTimestamp();
 
-        await channel.send({
-            embeds: [embed],
-            allowedMentions: { parse: [] }
-        });
+        await channel.threads.create({
+    name: `${clean(player)} - ${clean(level)}`,
+    message: {
+        embeds: [embed],
+        allowedMentions: { parse: [] }
+    }
+});
+
 
         res.status(201).json({
             success: true,
