@@ -104,6 +104,7 @@ export default {
 <p>Have either audio of your clicks or recording of your clicks from another device with both the screen and the input device viewable. Edited audio only does not count</p>
 <p>The recording must have a previous attempt and entire death animation shown before the completion, unless the completion is on the first attempt. Everyplay records are exempt from this</p>
 <p>The recording must also show the player hit the endwall and the "level completed!" popup, or the completion will be invalidated.</p>
+<p>You must have a cheat indicator at all times, even on the end-screen.</p>
 <p>Do not use secret routes or bug routes. Your record WILL be denied.</p>
 <p>Do not use easy modes, only a record of the unmodified level qualifies. That means NO copying levels for yourself (even if you need to add startposes, it will not count if you beat it from 0 on your own version if the version isn't approved by the list moderators).</p>
 <p>Once a level falls onto the Legacy List, we stop accepting records for it, the only ones we do is the ones posted while the level was still on the main/extended list.</p>
